@@ -7,6 +7,7 @@ Reference: M. Sajid, M. Tanveer and P. N. Suganthan, "Ensemble Deep Random Vecto
 Open Access Link of the Paper: https://doi.org/10.1109/TFUZZ.2024.3411614
 
 BibTex
+---------------------------
 ```
 @ARTICLE{10552388,
   author={Sajid, M. and Tanveer, M. and Suganthan, Ponnuthurai N.},
@@ -94,12 +95,12 @@ Remarks:
 	2. For the detailed experimental setup, please follow our paper.  
  
 ________________________________________________________________
-Some parts of the codes have been taken from:
+Some parts of the code have been taken from:
 
 	1. Shi, Qiushi, Rakesh Katuwal, Ponnuthurai N. Suganthan, and M. Tanveer. "Random vector functional link neural network based ensemble deep learning." Pattern Recognition 117 (2021): 107978.
  
 	2. Feng, Shuang, and CL Philip Chen. "Fuzzy broad learning system: A novel neuro-fuzzy model for regression and classification." IEEE transactions on cybernetics 50, no. 2 (2018): 414-424.
 
-01-May-2024
+06-Feb-2026
 
 
