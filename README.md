@@ -4,6 +4,21 @@ Please cite the following paper if you are using this code.
 
 Reference: M. Sajid, M. Tanveer and P. N. Suganthan, "Ensemble Deep Random Vector Functional Link Neural Network Based on Fuzzy Inference System," in IEEE Transactions on Fuzzy Systems, vol. 33, no. 1, pp. 479-490, Jan. 2025, doi: 10.1109/TFUZZ.2024.3411614.
 
+Open Access Link of the Paper: https://doi.org/10.1109/TFUZZ.2024.3411614
+
+BibTex
+```
+@ARTICLE{10552388,
+  author={Sajid, M. and Tanveer, M. and Suganthan, Ponnuthurai N.},
+  journal={IEEE Transactions on Fuzzy Systems}, 
+  title={Ensemble Deep Random Vector Functional Link Neural Network Based on Fuzzy Inference System}, 
+  year={2025},
+  volume={33},
+  number={1},
+  pages={479-490},
+  doi={10.1109/TFUZZ.2024.3411614}}
+```
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 We have put a demo of the "edRVFL-FIS" model with the "cardiotocography_3clases" dataset
